@@ -1,4 +1,6 @@
-# AgenteBDIenROS
-Proyecto de grado Ingeniería Electrónica PUJ por Sebastian De La Cruz  y Natalia Guevara.
+# BDI Agent in ROS
 
-En este repositorio se encuentra el paquete de ROS que contiene la arquitectura de un Agente BDI-CHA en ROS.
+Bachelor thesis, Pontificia Universidad Javeriana	
+
+
+Designed a Belief-Desire-Intention agent in ROS that drives autonomous behaviour from sensor input, implementing the reasoning loop that selects actions from perceived state.
